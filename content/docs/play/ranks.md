@@ -37,3 +37,7 @@ At 120 stars the stars stop counting. Legends are ordered by rating instead, a n
 Reaching Warlord in any season earns the Forgemaster badge, which opens the [Forge](/docs/play/forge/).
 
 Live standings: [`/server/leaderboard?name=season:{index}`](/docs/data/api/#leaderboard).
+
+## Codex: Your legacy onchain
+
+Every day, the Legends board and the Daily Top, top 1,000 each, are inscribed on Stellar by the Codex contract: the Battle ID and the score, in rank order. A day once written never changes, so a place on either board is on record forever. [Smart contracts](/docs/onchain/contracts/)

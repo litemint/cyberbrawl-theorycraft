@@ -23,7 +23,7 @@ Hard encounters against the season's bosses. Each season brings a new set. Fight
 
 ## Practice
 
-Try a build or learn a matchup against the AI with your Arena decks. No stars at stake.
+Try a build, or a prototype card via Lab battles, or learn a matchup against the AI with your Arena decks. No stars at stake.
 
 **Rewards:** Wins count toward your daily quests.
 
