@@ -22,7 +22,7 @@ In this article, I want to dig a little deeper into what the new set aims to ach
 
 <!-- Video goes here. -->
 
-## Health was a number, not a strategy
+## Health as Strategy
 
 Cyberbrawl already has several key cards built around Health, but they have never been particularly popular with players. For good reason: Armor is a much stronger stat in most situations. It can grow almost unbounded (up to 125) and synergizes with a wide range of both offensive and defensive mechanics.
 
@@ -37,13 +37,13 @@ Two simple rules guided the design:
 
 VITAL//CORE is not just a new strategy or deck. It is a set of new building blocks for the decks you already play and enjoy, and the ones you have yet to discover.
 
-Have a deck you love but wish you had a little more Health? Try Vitality Spec. Want to trade Armor for a larger Health pool? Try Bio Implant. Perhaps a single Stim from Auto Injector is all your deck needs to give its Energy economy a little boost.
+Have a deck you love but wish you had a little more Health? Try **Vitality Spec**. Want to trade Armor for a larger Health pool? Try **Bio Implant**. Perhaps a single Stim from **Auto Injector** is all your deck needs to give its Energy economy a little boost.
 
 These are all valid ways to play the new set. You don't need to commit to the entire Health line to benefit from it.
 
 The idea is to breathe new life into the existing meta, revisit old combinations and give players more room to experiment.
 
-But if you want to go all in, VITAL//CORE has something quite different in store: a fighter stripped of Armor, augmented by implants and powered by its own wounds.
+But if you want to go all in, VITAL//CORE has something quite different in store: **a fighter stripped of Armor, augmented by implants and powered by its own wounds.**
 
 ![VITAL//CORE](/img/vital-core-1.png "VITAL//CORE")
 
@@ -68,7 +68,7 @@ Three details matter:
 |---|---|
 | Health must be restored | A Repair at full Health releases nothing. |
 | No release with Armor | Stim keeps climbing behind Armor, but a heal only releases at 0 Armor. The Stim number turns red while it is held. |
-| Any heal counts | Repair cards, Repair Droid's +2 Health on your turn, a drain that heals. |
+| Any heal counts | Repair cards, **Repair Droid**'s +2 Health on your turn, a drain that heals. |
 
 So the mechanic rewards the opposite of what most good decks do today: drop your Armor and don't stay at full Health.
 
@@ -87,15 +87,15 @@ So the Health line carries its own wounds.
 
 **Bloodletting**: both players lose 10 Health.
 
-These cards are not there simply to hurt your opponent. They create room for your heals to work, and from there, Repair Droid alone can release your Stim every turn.
+These cards are not there simply to hurt your opponent. They create room for your heals to work, and from there, **Repair Droid** alone can release your Stim every turn.
 
 You are essentially turning your own wounds into fuel.
 
 Of course, they cut both ways, and that is the risk you sign up for:
 
-- Necrosis stacks, from either side, and it can kill.
-- If both players reach 0 on the same move, the last player who played Necrosis wins. There is no draw.
-- **Half Life** now reads "Cure Necrosis": 15 Health and every Necrosis ends.
+- **Necrosis** stacks, from either side, and it can kill.
+- If both players reach 0 on the same move, the last player who played **Necrosis** wins. There is no draw.
+- **Half Life** now reads "Cure Necrosis": 15 Health and every **Necrosis** ends.
 
 ## The VITAL//CORE toolkit
 
@@ -121,7 +121,7 @@ This is the archetype VITAL//CORE was built around.
 
 While an Armor deck builds its defenses over the course of a fight, a Stim deck builds its Energy engine.
 
-Play **Necrosis** early to turn Repair Droid into a recurring source of Energy. Use **Bloodletting** to create more room for healing, and time your heals to make every release count. Watch your entire hand surge with Energy, turn after turn.
+Play **Necrosis** early to turn **Repair Droid** into a recurring source of Energy. Use **Bloodletting** to create more room for healing, and time your heals to make every release count. Watch your entire hand surge with Energy, turn after turn.
 
 - **Passives:** Vitality Spec, Repair Mastery, Bio Implant, Stim Implant, Repair Droid
 - **Favorite:** Necrosis
@@ -157,7 +157,7 @@ Readers of a certain trilogy might already know where he gets his supplies. ;)
 
 Three more cards will make their way into the game with the release of VITAL//CORE: **Remote Leech**, **Time Loop** and **Static Shock**.
 
-All three were suggested by players and have gone through testing in {{< extlink "https://lab.cyberbrawl.io" "the Lab" >}}. While they are not part of the Health line, they bring new possibilities to the wider meta. Time Loop and Static Shock will be Legendary cards, with their own unlock paths.
+All three were suggested by players and have gone through testing in {{< extlink "https://lab.cyberbrawl.io" "the Lab" >}}. While they are not part of the Health line, they bring new possibilities to the wider meta. **Time Loop** and **Static Shock** will be Legendary cards, with their own unlock paths.
 
 This is also what the Lab is about: players bringing their own ideas to the table, testing them together and ultimately seeing them become part of Cyberbrawl.
 
