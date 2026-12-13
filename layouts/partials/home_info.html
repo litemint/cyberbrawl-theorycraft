@@ -30,6 +30,13 @@
     </div>
   </section>
 
+  <!-- BANNER: a picture, a click opens the article -->
+  {{ with .banner }}
+  <a class="home-trailer" href="{{ .url | relURL }}" title="{{ .title }}">
+    <img class="home-banner-image" src="{{ .image | relURL }}" alt="{{ .title }}">
+  </a>
+  {{ end }}
+
   <!-- TRAILER: a muted loop, a click goes to the channel -->
   {{ with .trailer }}
   <a class="home-trailer" href="{{ .url }}" target="_blank" rel="noopener noreferrer" title="{{ .title }}">

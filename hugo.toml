@@ -80,12 +80,18 @@ enableRobotsTXT = true
   image = "img/discord-thumb.png"
   url   = "https://litemint.gg"
 
+# The banner: a picture on the home, a click opens the article.
+[params.homeInfoParams.banner]
+  image = "img/vital-core-1.png"
+  url   = "posts/vital-core-designing-health-line-cyberbrawl/"
+  title = "VITAL//CORE: Designing the Health Line in Cyberbrawl"
+
 # The trailer: a muted loop on the home, a click goes to the channel.
-[params.homeInfoParams.trailer]
-  src    = "https://cdn.litemint.com/static/trailer-hero-protocol-720.mp4"
-  poster = "https://cdn.litemint.com/static/trailer-hero-protocol-poster.jpg"
-  url    = "https://www.youtube.com/litemint"
-  title  = "Hero Protocol trailer, watch on YouTube"
+# [params.homeInfoParams.trailer]
+#   src    = "https://cdn.litemint.com/static/trailer-hero-protocol-720.mp4"
+#   poster = "https://cdn.litemint.com/static/trailer-hero-protocol-poster.jpg"
+#   url    = "https://www.youtube.com/litemint"
+#   title  = "Hero Protocol trailer, watch on YouTube"
 
 [[params.socialIcons]]
   name = "discord"
