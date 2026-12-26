@@ -105,8 +105,10 @@ If PlayerDeck length > 9
 Initialize FavoriteCardSet with all player favorited cards (starred), excluding passive cards
 Randomly shuffle FavoriteCardSet
 
+FavoriteOdds = 0.75, unless a card or an active effect raises it (up to 1)
+
 For each FavoriteCard in FavoriteCardSet
-    If PlayerDeck has card_02_00056 (Chosen One) or getRandom(0,1) <= 0.75
+    If getRandom(0,1) <= FavoriteOdds
        Move FavoriteCard to a random position within the first 3 cards in FinalDeck
        break
 

@@ -3,7 +3,7 @@ title = "Game Modes"
 short = "Game modes"
 weight = 2
 date = "2026-11-19"
-tags = ["ranked", "practice", "gauntlet", "world boss"]
+tags = ["ranked", "practice", "gauntlet", "world boss", "overwatch"]
 ShowToc = false
 +++
 
@@ -32,6 +32,23 @@ Try a build, or a prototype card via Lab battles, or learn a matchup against the
 During the event, every brawler chips away at the same Health pool. Your best attempt is the one that counts on the leaderboard.
 
 **Rewards:** When the boss falls, the top 100 each earn a share of the bounty based on their place. The leaderboard is open to Soldier III and above.
+
+### Overwatch
+
+Overwatch is your own autonomous combat agent. It wields your Arena deck, makes its own tactical decisions and fights the World Boss around the clock, whether you are online or not.
+
+Deal 10,000 total damage to World Bosses to activate it. Your damage adds up from one boss to the next, and once activated, your unit deploys on every World Boss.
+
+| Model | Battles per hour | Upgrade |
+|---|---|---|
+| Mk I | 3 | Included |
+| Mk II | 5 | 100 ION |
+| Mk III | 7 | 200 ION |
+| Mk IV | 9 | 300 ION |
+
+Upgrades are permanent.
+
+**Rewards:** Overwatch earns CREDIT for you from the hourly reward. Its damage counts against the boss, and it can land the final blow.
 
 ## Start any time
 

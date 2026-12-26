@@ -70,7 +70,7 @@ r  = r + q / (1/rd² + 1/d²) × g × (s − E)
 rd = max(50, sqrt(1 / (1/rd² + 1/d²)))
 ```
 
-`g` weighs the opponent's certainty: a result against someone the system knows well counts in full, a result against someone it barely knows counts a little less. Bots are known opponents with a deviation of 30, so results against them count almost in full.
+`g` weighs the opponent's certainty: a result against someone the system knows well counts in full, a result against someone it barely knows counts a little less. The AI is a known opponent with a deviation of 30, so results against it count almost in full.
 
 ## In short
 

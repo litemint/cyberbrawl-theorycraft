@@ -19,7 +19,7 @@ If you know Hearthstone, think Gold, Arcane Dust and Runestones, with crafting b
 
 ## Supply
 
-The supply of CREDIT is 299,792,458. Each ranked season releases `5,000,000 × 0.98^season`; the schedule lands on the supply at season 122. Of each season's reward:
+The supply of CREDIT is 299,792,458. CREDIT is released in three-month calendar seasons, separate from the ranked seasons. Each releases `5,000,000 × 0.98^season`; the schedule lands on the supply at season 122. Of each season's reward:
 
 | Share | Goes to |
 |---|---|

@@ -158,13 +158,19 @@ Get overall game statistics.
 {
   "credit": {
     "supply": 299792458,
-    "earned": 22070571.68711
+    "earned": 29445948.3511987,
+    "minted": 13388604.451198699,
+    "authorized": 1526
   },
   "players": {
-    "total": 160567
+    "total": 34313
+  },
+  "cards": {
+    "earned": 2665306,
+    "minted": 4940
   },
   "battles": {
-    "total": 6287446
+    "total": 6011740
   }
 }
 ```
@@ -241,14 +247,19 @@ Get the Battle Nexus: the live tournament and its brackets, rounds, matches with
 **Content example** (abridged):
 ```json
 {
-  "live": { "id": "beta-launch", "title": "legends-tournament", "cover": "/assets/aae6cb-poster_0002.png", "enabled": false, "time": 1734429298, "registrations": true },
+  "live": { "id": "legends-6", "title": "Legends VI", "subtitle": "Tournament", "state": "registering", "cover": "https://static.cyberbrawl.io/posters/legends6-tournament.png", "enabled": false, "time": 1797638400, "registrations": true },
   "brackets": [
     {
-      "id": "beta-launch",
+      "id": "trailblazer",
+      "test": false,
+      "status": "round-2",
+      "hash": "6d1451adda4f44d3a1a27118388ea34db5c6c8316141378bd9467d4d64644c3e",
+      "seed": 2274470799,
+      "seeded": ["…"],
       "rounds": [
-        { "id": "round-32", "current": false, "matches": [ { "bestof": 9, "players": ["6pqirj", "eesphk"], "score": [5, 3], "battles": ["3c6lt3", "y9nrqr"] } ] }
+        { "id": "round-32", "matches": [ { "bestof": 9, "players": ["6pqirj", "eesphk"], "score": [5, 3], "battles": ["3c6lt3", "y9nrqr"] } ] }
       ],
-      "players": [ { "id": "gonz0", "name": "gonz0", "back": 2, "stats": [] } ]
+      "players": [ { "id": "gonz0", "name": "gonz0", "back": 2, "stats": [120, 134300, 69, 4, 40, 1343, 2234, 13334] } ]
     }
   ]
 }

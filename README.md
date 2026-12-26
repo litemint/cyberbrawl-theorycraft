@@ -8,7 +8,7 @@ Every page has an **Edit this page** link to its source here. Found a number tha
 
 ## Layout
 
-- `content/docs/` is the reference, the side menu. Four sections, `play`, `economy`, `onchain`, `data`, each a folder with an `_index.md` and its pages, ordered by `weight`. A page's `short` front matter is its name in the menu when the title is long.
+- `content/docs/` is the reference, the side menu. Four sections, `play`, `tools`, `onchain`, `data`, each a folder with an `_index.md` and its pages, ordered by `weight`. A page's `short` front matter is its name in the menu when the title is long.
 - `content/posts/` is the talk: releases, deep dives, community write-ups, newest first.
 - `content/authors/<handle>/_index.md` is a contributor card; posts name authors with `authors = ["handle"]`.
 - `content/docs/data/api.md` is generated from the game server's routes. Do not edit it by hand, it is overwritten on the next generation.
