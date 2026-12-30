@@ -130,7 +130,7 @@ Play **Necrosis** early to turn **Repair Droid** into a recurring source of Ener
 Try this deck:
 
 ```
-CBCQHAWDIRCQNBWHBIISDATCAJRIEYWCMMBEAQW
+CBCQHAWDIRCQNBWHBIIRLFSXC5LYAQU
 ```
 
 ## STIM TRIALS
